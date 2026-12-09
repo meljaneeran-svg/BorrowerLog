@@ -1,0 +1,6 @@
+{
+  "name": "Borrowers Log",
+  "description": "Complete borrowers management, lending ledger, repayment tracking, asset availability, and audit trail system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
